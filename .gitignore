@@ -1,0 +1,10 @@
+# Your own colour test answers and undo data stay on your Mac
+result.json
+state.json
+backup/
+
+.venv/
+node_modules/
+.DS_Store
+.impeccable/
+._*

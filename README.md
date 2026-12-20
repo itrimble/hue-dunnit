@@ -6,7 +6,7 @@
 
 Nine colourblind-friendly themes for **iTerm2**, Apple's **Terminal** and **OpenCode** on the Mac, plus a short colour test that suggests one.
 
-Terminals lean on red, green and yellow to say failed, passed and careful. For a lot of people those colours look alike. These themes move them apart.
+I'm colourblind. Terminals lean on red, green and yellow to say failed, passed and careful, and those are the colours people like me mix up. So I made themes that move them apart. I use Red-Green High Contrast, the one the colour test picked for me.
 
 ## Before and after
 
@@ -145,7 +145,7 @@ The simulations are Machado, Oliveira and Fernandes (2009) for red and green, an
 
 ## What to know
 
-- A simulation is an estimate. Your eyes get the final vote.
+- A simulation is an estimate, and I'm one colourblind person. Your eyes get the final vote. If two colours still run together for you, [tell me which](https://github.com/itrimble/hue-dunnit/issues).
 - The colour test helps you pick a theme. It is not a medical diagnosis.
 - Programs that choose their own exact colours ignore terminal themes.
 - The screenshots cover iTerm2 and Terminal. I have not photographed the OpenCode themes.
